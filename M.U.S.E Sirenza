@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Audições M.U.S.E Sirenza</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background: #fff;
+    color: #1a1a1a;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  header h1 {
+    font-family: 'Didot', serif;
+    letter-spacing: 0.4em;
+    font-weight: normal;
+    font-size: 2.2rem;
+    color: #7b1627; /* vinho */
+  }
+  main h2 {
+    font-family: 'Didot', serif;
+    font-size: 1.8rem;
+    color: #7b1627;
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.1em;
+    text-align: center;
+  }
+  main p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  form {
+    background: #f9f7f1;
+    border: 1px solid #7b1627;
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+  label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+    color: #1a1a1a;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="url"],
+  input[type="number"],
+  textarea {
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Georgia', serif;
+    font-size: 1rem;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+  button {
+    background: #7b1627;
+    color: #f0d36d;
+    font-weight: bold;
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background: #5c0f1b;
+  }
+  section.info {
+    margin-top: 2rem;
+    font-size: 0.95rem;
+    color: #333;
+  }
+  section.info ul {
+    padding-left: 1.2rem;
+  }
+  footer {
+    margin: 3rem 1rem 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+  }
+  footer a {
+    color: #7b1627;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  footer a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>M.U.S.E</h1>
+</header>
+
+<main>
+  <h2>Audições Abertas para o M.U.S.E Sirenza!</h2>
+  <p>Se você tem entre 15 e 19 anos e quer fazer parte do nosso grupo, envie seu vídeo de apresentação para a gente!</p>
+
+  <form action="https://formspree.io/f/mgebpowy" method="POST">
+    <label for="nome">Nome completo</label>
+    <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+
+    <label for="idade">Idade</label>
+    <input type="number" id="idade" name="idade" min="15" max="19" placeholder="Sua idade" required />
+
+    <label for="contato">Contato (WhatsApp ou telefone)</label>
+    <input type="text" id="contato" name="contato" placeholder="Número para contato" required />
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" placeholder="Seu melhor e-mail" required />
+
+    <label for="video">Link do vídeo (YouTube, TikTok, Instagram, etc)</label>
+    <input type="url" id="video" name="video" placeholder="Cole o link do seu vídeo" required />
+
+    <label for="texto">Conte um pouco sobre você e sua experiência musical</label>
+    <textarea id="texto" name="texto" placeholder="Escreva aqui..."></textarea>
+
+    <button type="submit">Enviar Inscrição</button>
+  </form>
+
+  <section class="info">
+    <h3>Informações importantes</h3>
+    <ul>
+      <li>Idade entre 15 e 19 anos.</li>
+      <li>Envie um vídeo de apresentação com sua voz e/ou dança.</li>
+      <li>Prazo para envio: 30 de agosto de 2025.</li>
+      <li>Avaliamos talento, carisma e potencial para o grupo.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Siga a gente no TikTok: 
+    <a href="https://www.tiktok.com/@m.u.s.e.sirenza" target="_blank">@m.u.s.e.sirenza</a>
+  </p>
+  <p>Contato: <a href="mailto:sirenzamuse@gmail.com">sirenzamuse@gmail.com</a></p>
+  <p>&copy; 2025 M.U.S.E Sirenza. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
